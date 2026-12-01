@@ -1,9 +1,8 @@
-# Pages à publier sur le site web
+# Site web de Flicko (GitHub Pages)
 
-`confidentialite.html` : politique de confidentialité et mentions légales (français et anglais), en un seul fichier sans dépendance.
+Publié depuis un dépôt **public** séparé (`pmancaux/flicko-site`), car le dépôt du jeu est privé.
+- `index.html` : page d'accueil du jeu
+- `confidentialite.html` : politique de confidentialité et mentions légales (FR/EN), adresse à donner à App Store Connect,
+  à la Play Console et à `Data.PRIVACY_URL` (`client/native/scripts/data.gd`).
 
-Avant de la publier, remplacer les passages surlignés en jaune : adresse e-mail de contact, nom, adresse et téléphone de l'hébergeur.
-
-L'adresse de cette page est demandée par App Store Connect (« URL de la politique de confidentialité ») et par la Play Console
-(« Règles de confidentialité »), puis elle est mise dans le jeu : `Data.PRIVACY_URL` dans `client/native/scripts/data.gd`
-(bouton dans Réglages → Crédits et licences).
+Mettre à jour le site : `git subtree push --prefix site site main` (remote `site` = `git@github.com:pmancaux/flicko-site.git`).
